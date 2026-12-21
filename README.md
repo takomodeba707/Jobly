@@ -3,7 +3,7 @@
 Jobly helps students find flexible, part-time, and one-day shifts that fit around classes. This repository contains the app landing experience, an interactive 7-level startup pitch game (2 min 5 sec total), and supporting exam documentation.
 
 ## Links
-- **Live Site / Game:** `[ADD_URL]`
+- **Live Site / Game:** `[https://jobly-7-432899457528.europe-west2.run.app/]`
 - **Design Spec:** `DESIGN.md`
 - **Visual Assets:** `assets/`
 
